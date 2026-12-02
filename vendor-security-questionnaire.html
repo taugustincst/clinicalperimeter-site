@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How to answer a hospital vendor security questionnaire: what reviewers look for, the evidence that satisfies them, the answers that get vendors flagged, and how to prepare before the questionnaire arrives.">
+<title>How to Answer a Hospital Vendor Security Questionnaire — Clinical Perimeter</title>
+<link rel="canonical" href="https://clinicalperimeter.com/vendor-security-questionnaire.html">
+<style>
+  :root{
+    --ink:#14201C; --deep:#0C2B26; --teal:#0E7A63; --teal-dark:#0A5C4B;
+    --mint:#E7F2EE; --paper:#FAFAF7; --card:#FFFFFF; --line:#DDE5E0;
+    --muted:#54655E; --accent:#C9902E; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{background:var(--deep);color:#fff}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+  .brand{font-weight:800;font-size:22px;letter-spacing:.4px}
+  .brand span{color:#7FD1BC}
+  .brand small{display:block;font-weight:500;font-size:12.5px;color:#A9C6BE;letter-spacing:0}
+  nav a{color:#E4F0EC;text-decoration:none;margin-left:22px;font-size:15px}
+  nav a:hover{color:#7FD1BC}
+  nav a.cta{background:var(--accent);color:#221A08;padding:8px 16px;border-radius:8px;font-weight:700}
+  nav a.cta:hover{color:#221A08;background:#DCA53E}
+  .hero{background:linear-gradient(180deg,var(--deep) 0%,#0A201B 100%);color:#fff;padding:56px 0 64px}
+  .hero h1{font-size:41px;line-height:1.16;margin:0 0 18px;font-weight:800}
+  .hero h1 em{font-style:normal;color:#7FD1BC}
+  .hero p.lede{font-size:19.5px;color:#CFE2DC;max-width:740px;margin:0 0 28px}
+  .hero .actions a{display:inline-block;margin-right:14px;padding:13px 24px;border-radius:9px;text-decoration:none;font-weight:700;font-size:16px}
+  .btn-gold{background:var(--accent);color:#221A08}
+  .btn-ghost{border:1.5px solid #5E857A;color:#E4F0EC}
+  .hero .note{margin-top:22px;font-size:14px;color:#93B3AA}
+  section{padding:56px 0 6px}
+  h2{font-size:28px;color:var(--deep);margin:0 0 8px;font-weight:800}
+  .kicker{text-transform:uppercase;letter-spacing:2.5px;font-size:12.5px;color:var(--teal);font-weight:700;margin:0 0 10px}
+  .sub{color:var(--muted);max-width:760px;margin:0 0 30px;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .card h3{margin:0 0 8px;font-size:18px;color:var(--deep)}
+  .card p{margin:0 0 10px;font-size:15.5px;color:#33423C}
+  .card ul{margin:0;padding-left:18px;font-size:15.5px;color:#33423C}
+  .card li{margin-bottom:6px}
+  .price-band{background:var(--deep);color:#E4F0EC;border-radius:var(--radius);padding:32px 36px;margin:26px 0 6px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+  .price-band .amount{font-size:38px;font-weight:800;color:#fff}
+  .price-band p{margin:4px 0 0;color:#A9C6BE;font-size:15.5px;max-width:520px}
+  .warn{background:#FDF6E4;border:1px solid #EBD9A0;border-radius:var(--radius);padding:18px 22px;font-size:15.5px;color:#5C4A12}
+  footer{background:#081C18;color:#A9C6BE;margin-top:64px;padding:38px 0 30px;font-size:14.5px}
+  footer a{color:#E4F0EC}
+  footer .fine{margin-top:22px;padding-top:16px;border-top:1px solid #1D3A34;font-size:13px;color:#77958B}
+  @media (max-width:640px){ .hero h1{font-size:31px} nav a{margin-left:14px} nav a.hideS{display:none} }
+
+  main.wrap{padding-top:34px;padding-bottom:10px}
+  main h1{font-size:30px;color:var(--deep);line-height:1.25}
+  main h2{font-size:22px}
+  table{border-collapse:collapse;width:100%;margin:14px 0}
+  th,td{border:1px solid var(--line);padding:8px 12px;text-align:left}
+  th{background:var(--mint)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap topbar">
+    <div class="brand">Clinical <span>Perimeter</span>
+      <small>AugustInnovations LLC dba Clinical Perimeter</small>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Service sheet</a>
+      <a href="index.html#contact" data-lead-open>Scope a test</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<h1>How to answer a hospital vendor security questionnaire</h1>
+<p><strong>AugustInnovations LLC dba Clinical Perimeter</strong> · hello@clinicalperimeter.com · clinicalperimeter.com</p>
+<p>The questionnaire usually arrives at the worst possible moment: the clinical team likes your product, procurement is moving, and then a spreadsheet with two hundred security questions lands in your inbox with a due date. It is tempting to treat it as paperwork. On the buyer side of the table, it is not paperwork — it is a risk decision. The health system is a covered entity choosing a business associate, and your answers become part of how it justifies that choice under its own HIPAA obligations.</p>
+<p>This guide is written from the reviewer&rsquo;s side. Clinical Perimeter&rsquo;s founder reviews vendor security evidence as part of clinical systems work — reading questionnaires, test reports, and policy documents submitted by healthcare software vendors. What follows is how those answers are actually read, and what separates an answer that holds up from one that gets a vendor flagged.</p>
+<h2>What the reviewer is actually checking</h2>
+<p>Reviewers are not grading your security program in the abstract. They are answering three narrower questions about every response you give:</p>
+<ul>
+<li><strong>Is it specific?</strong> &ldquo;Data is encrypted&rdquo; is a claim. &ldquo;TLS 1.2+ in transit; AES-256 at rest, keys managed in our cloud provider&rsquo;s KMS&rdquo; is an answer.</li>
+<li><strong>Is it consistent?</strong> Your encryption answer is read against your architecture description, your subprocessor list, and your own website. Contradictions between sections are the single fastest way to get flagged — not because one answer is wrong, but because inconsistency tells the reviewer the answers were assembled rather than operated.</li>
+<li><strong>Is there evidence behind it?</strong> A control you can document is worth more than a stronger control you can only assert.</li>
+</ul>
+<h2>The evidence that satisfies reviewers</h2>
+<ul>
+<li><strong>Policies with dates and owners.</strong> A security program, access control, and incident response policy — each with a named owner and a review date inside the last year. A dated, owned policy reads as a living document. An undated PDF reads as something produced for the occasion.</li>
+<li><strong>A recent penetration test of the application itself.</strong> The report, or an attestation letter summarizing it: who tested, what methodology, what scope, when, and what happened to the findings. Reviewers look for a test inside the last twelve months — see <a href="buyer-security-review.html">what a buyer security review actually checks</a> for where this fits in the wider process.</li>
+<li><strong>Concrete access controls.</strong> Multi-factor authentication for administrative and remote access, unique named accounts, role-based permissions, and a defined offboarding process. In healthcare applications, reviewers pay particular attention to how clinical and administrative roles are separated.</li>
+<li><strong>An incident response plan that has been exercised.</strong> A plan plus evidence it has been walked through — a tabletop exercise counts — reads very differently from a template with the company name filled in.</li>
+<li><strong>Backups with tested restores.</strong> &ldquo;We back up daily&rdquo; is half an answer. When the restore was last tested, and how long it took, is the other half.</li>
+<li><strong>A current subprocessor list and a plain data-flow description.</strong> Where patient data lives, what it touches, and who else processes it. Reviewers cannot approve what they cannot map.</li>
+</ul>
+<h2>Answers that get vendors flagged</h2>
+<ul>
+<li><strong>&ldquo;We take security seriously.&rdquo;</strong> Any content-free assurance. It occupies the space where a control should be described, and reviewers treat it as a missing answer.</li>
+<li><strong>&ldquo;HIPAA certified.&rdquo;</strong> There is no HIPAA certification. Claiming one tells the reviewer the vendor does not know the framework it is claiming to satisfy — and casts doubt on every adjacent answer.</li>
+<li><strong>Yes to everything.</strong> A five-person SaaS company claiming a 24/7 security operations center, a dedicated compliance team, and annual red-team exercises will be asked follow-ups it cannot support. One collapsed answer re-opens the whole submission.</li>
+<li><strong>A vulnerability scan presented as a penetration test.</strong> Reviewers can tell the difference on sight: a scanner printout has no methodology, no manual testing, no exploitation, no remediation narrative. Presenting one as a test is a credibility problem, not a shortcut.</li>
+<li><strong>A three-year-old test.</strong> It describes an application that no longer exists. Stale evidence is treated as absent evidence, with a note about cadence.</li>
+<li><strong>Policies all dated the week the questionnaire arrived.</strong> Reviewers notice. A young program is forgivable; a program apparently invented for the occasion is not.</li>
+<li><strong>Blank or unexplained &ldquo;N/A&rdquo; on core items.</strong> Incident response, encryption, and access control always apply to software handling patient data. If an item genuinely does not apply, the reason is the answer.</li>
+</ul>
+<h2>Prepare before the questionnaire arrives</h2>
+<p>The vendors who answer well are not better writers — they are better filed. The work is done before the deal depends on it:</p>
+<ul>
+<li><strong>Build an evidence library now.</strong> Current policies, the latest test attestation, an architecture and data-flow diagram, the subprocessor list, an incident response summary. Answer each question once, from documents, and reuse across buyers.</li>
+<li><strong>Assign one owner for security answers.</strong> One voice keeps facts and phrasing consistent across every questionnaire your company returns.</li>
+<li><strong>Put testing on an annual cadence.</strong> Then the evidence is never stale at the moment a contract depends on it, and the date question answers itself.</li>
+<li><strong>Pre-write the honest gaps.</strong> Where the true answer is &ldquo;not yet,&rdquo; pair it with a remediation plan, an owner, and a date. A gap with a plan reads as a managed risk. A gap dressed as a yes reads as a finding waiting to happen.</li>
+</ul>
+<h2>Answering, question by question</h2>
+<ul>
+<li>Answer the question asked, in the terms asked — do not substitute the question you prepared for.</li>
+<li>Attach the evidence instead of describing it at length.</li>
+<li>Use &ldquo;not applicable&rdquo; with a one-line reason rather than forcing a yes.</li>
+<li>Keep every answer consistent with your website and sales materials. Reviewers check, and marketing claims the evidence contradicts will be quoted back to you.</li>
+</ul>
+<p>Clinical Perimeter&rsquo;s <a href="index.html#kit">Security Evidence Readiness Kit</a> packages this preparation — an answer bank for the questions buyers actually ask, the policy templates behind the answers, and an evidence checklist mapped to the questionnaire. When a buyer asks for a test itself, the <a href="services.html">service sheet</a> describes the engagement.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <div><strong style="color:#fff">Clinical Perimeter</strong> — web application penetration testing for healthcare software vendors<br>
+    AugustInnovations LLC dba Clinical Perimeter · Plumas Lake, California</div>
+    <p class="fine">© 2026 AugustInnovations LLC · <a href="index.html">clinicalperimeter.com</a> · <a href="mailto:hello@clinicalperimeter.com">hello@clinicalperimeter.com</a></p>
+  </div>
+</footer>
+<script src="lead.js" data-inbox="hello@clinicalperimeter.com" data-brand="Clinical Perimeter" data-site="clinicalperimeter.com" data-interests="Penetration test scoping|General question" data-interest="Penetration test scoping" data-head="#0C2B26" data-accent="#C9902E" data-accent-ink="#0C2B26" data-seed="cp-scoping" data-seed-interest="Penetration test scoping"></script>
+</body>
+</html>
